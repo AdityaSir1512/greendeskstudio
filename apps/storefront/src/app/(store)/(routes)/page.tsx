@@ -42,7 +42,13 @@ export default async function Index() {
    return (
       <div className="flex flex-col border-neutral-200 dark:border-neutral-700">
          {banners.length > 0 && (
-            <Carousel images={banners.map((obj) => obj.image)} />
+            <Carousel
+               images={banners.map(({ image, label }) => ({
+                  src: image,
+                  alt: label,
+               }))}
+               sizes="100vw"
+            />
          )}
          <div className="my-8 max-w-3xl">
             <h1 className="text-3xl font-semibold tracking-tight">

@@ -63,9 +63,10 @@ export const Product = ({ product }: { product: ProductWithIncludes }) => {
                   <Image
                      className="rounded-t-lg"
                      src={product?.images[0]}
-                     alt="product image"
+                     alt={product.title}
                      fill
-                     sizes="(min-width: 1000px) 30vw, 50vw"
+                     sizes="(min-width: 1280px) 25vw, (min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
+                     loading="lazy"
                      style={{ objectFit: 'cover' }}
                   />
                </div>

@@ -4,6 +4,28 @@
 
 Live: **https://greendeskstudio.dev**
 
+## 📋 Current production status
+
+The complete repository-specific deployment and database audit is available in
+[`DEPLOYMENT_README.md`](./DEPLOYMENT_README.md). It documents:
+
+- The current application purpose, features, routes, structure, and technology stack.
+- GreenDeskStudio branding and remaining legacy identifiers.
+- PostgreSQL, Neon, Prisma, schema, seed, and migration status.
+- Vercel root directory, build commands, environment variables, and deployment risks.
+- Domain, DNS, and HTTPS responsibilities between Vercel and Name.com.
+- A production-readiness checklist with exact next actions.
+- The safe, repository-specific order for initializing a new Neon database.
+
+The deployment/database audit itself was read-only; it did not change DNS,
+Vercel settings, or database state. The repository now also includes SEO
+milestone code fixes and the Next.js 16.4.6 security update. Database commands
+such as `prisma db push` and the seed script require explicit approval before
+execution.
+
+For the database-only initialization plan, see
+[`DATABASE_INITIALIZATION_README.md`](./DATABASE_INITIALIZATION_README.md).
+
 ## 👋 Introduction
 
 This is a browse-only catalogue of sustainable desk accessories (bamboo laptop stands, recycled paper organizers, cork desk mats, cable and lighting accessories) built for a technical-SEO mini-project: crawlable architecture, one-intent-per-page mapping, internal linking, structured data and Core Web Vitals measurement.

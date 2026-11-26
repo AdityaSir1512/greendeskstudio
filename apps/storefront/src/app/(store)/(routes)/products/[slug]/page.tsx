@@ -116,7 +116,13 @@ export default async function Product({ params }: Props) {
 const ImageColumn = ({ product }) => {
    return (
       <div className="relative min-h-[50vh] w-full col-span-1">
-         <Carousel images={product?.images} />
+         <Carousel
+            images={product.images.map((src, index) => ({
+               src,
+               alt: `${product.title} - product view ${index + 1}`,
+            }))}
+            sizes="(min-width: 768px) 33vw, 100vw"
+         />
       </div>
    )
 }

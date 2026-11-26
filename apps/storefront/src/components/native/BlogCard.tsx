@@ -42,9 +42,10 @@ export function BlogPostCard({ post }) {
                   <Image
                      className="rounded-t-lg"
                      src={image}
-                     alt="product image"
+                     alt={`${title} - buying guide cover`}
                      fill
-                     sizes="(min-width: 1000px) 30vw, 50vw"
+                     sizes="(min-width: 768px) 33vw, 100vw"
+                     loading="lazy"
                      style={{ objectFit: 'cover' }}
                   />
                </div>

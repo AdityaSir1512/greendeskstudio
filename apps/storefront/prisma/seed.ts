@@ -321,7 +321,7 @@ Browse both sizes in our [cork desk mats](/categories/desk-mats) catalogue. All 
          keywords: ['bamboo vs plastic desk accessories', 'bamboo or plastic organizer', 'eco friendly desk setup'],
          content: `## Short answer
 
-Bamboo wins where you touch it daily — stands, lamps, boxes you open every day. Plastic wins where it gets wet or abused: under-desk trays near washbasins and the cheapest clip-ons.
+Bamboo is a grass, not a tree, as explained in this overview of [bamboo's botanical classification](https://en.wikipedia.org/wiki/Bamboo). Bamboo wins where you touch it daily — stands, lamps, boxes you open every day. Plastic wins where it gets wet or abused: under-desk trays near washbasins and the cheapest clip-ons.
 
 <ProsCard title="bamboo desk accessories" pros={["Warm feel and honest looks — no fake wood grain", "Stiff and light: ideal for foldable stands and risers", "Ages gracefully instead of scratching white", "Fully recyclable packaging and plastic-free options"]} />
 
@@ -331,7 +331,9 @@ Bamboo wins where you touch it daily — stands, lamps, boxes you open every day
 
 Pick plastic for cable trays in damp corners, ultra-cheap starter organizers, and anything you expect to replace within a year. For the visible, daily-touch core of your desk — the stand, the lamp, the cable box — bamboo is the lower-regret buy.
 
-See both materials in our [laptop stands](/categories/laptop-stands) and [cable management](/categories/cable-management) sections. All products shown are fictional prototype entries.`,
+See both materials in our [laptop stands](/categories/laptop-stands) and [cable management](/categories/cable-management) sections. All products shown are fictional prototype entries.
+
+As a class prototype, we also use search intent to plan comparisons readers are looking for. Our [SeoNaLabs keyword research](https://seonalabs.com) helps identify those questions before drafting a guide.`,
       },
       {
          slug: 'small-desk-setup-ideas-for-hostel-rooms',

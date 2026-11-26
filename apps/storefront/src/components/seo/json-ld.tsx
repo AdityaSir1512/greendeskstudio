@@ -1,5 +1,6 @@
-export const SITE_URL =
+export const SITE_URL = new URL(
    process.env.NEXT_PUBLIC_URL || 'https://greendeskstudio.dev'
+).origin
 
 type JsonValue =
    | string
@@ -37,9 +38,12 @@ export function organization(): JsonValue {
    return {
       '@context': 'https://schema.org',
       '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
       name: 'GreenDeskStudio',
       url: SITE_URL,
       logo: `${SITE_URL}/opengraph-image`,
+      description:
+         'A class prototype catalogue of sustainable desk accessories. Transactions are disabled.',
    }
 }
 
@@ -47,7 +51,9 @@ export function webSite(): JsonValue {
    return {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
       name: 'GreenDeskStudio',
       url: SITE_URL,
+      publisher: { '@id': `${SITE_URL}/#organization` },
    }
 }

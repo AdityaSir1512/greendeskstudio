@@ -4,15 +4,16 @@ import Step from '@/components/native/mdx/Step'
 import Image from 'next/image'
 import Link from 'next/link'
 
-function MDXImage({ alt, src }) {
+function MDXImage({ alt, src }: { alt: string; src: string }) {
    return (
-      <div className="my-6 w-full">
+      <div className="relative my-6 aspect-video w-full">
          <Image
             alt={alt}
             className="mx-auto rounded-lg"
             src={src}
             fill
-            sizes="(min-width: 1000px) 30vw, 50vw"
+            sizes="(min-width: 1000px) 750px, 100vw"
+            loading="lazy"
          />
       </div>
    )

@@ -40,7 +40,6 @@ export default function Footer() {
             <Links />
          </div>
          <Separator className="mt-8 mb-6" />
-         <Socials />
       </footer>
    )
 }
@@ -81,37 +80,6 @@ function Trademark() {
                Reserved.
             </span>
          </span>
-      </div>
-   )
-}
-
-function Socials() {
-   return (
-      <div className="mb-6 flex justify-center space-x-6 text-sm text-muted-foreground">
-         <a
-            href="https://instagram.com"
-            target="_blank"
-            rel="noreferrer"
-            className="transition duration-300 hover:text-foreground"
-         >
-            Instagram
-         </a>
-         <a
-            href="https://x.com"
-            target="_blank"
-            rel="noreferrer"
-            className="transition duration-300 hover:text-foreground"
-         >
-            X
-         </a>
-         <a
-            href="https://github.com"
-            target="_blank"
-            rel="noreferrer"
-            className="transition duration-300 hover:text-foreground"
-         >
-            GitHub
-         </a>
       </div>
    )
 }

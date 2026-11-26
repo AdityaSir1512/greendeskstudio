@@ -119,9 +119,10 @@ function Recomendations({ recommendations }) {
                            <Image
                               className="rounded-t-lg"
                               src={image}
-                              alt="Blog Post Cover"
+                              alt={`${title} - buying guide cover`}
                               fill
-                              sizes="(min-width: 1000px) 30vw, 50vw"
+                              sizes="(min-width: 768px) 25vw, 100vw"
+                              loading="lazy"
                               style={{ objectFit: 'cover' }}
                            />
                         </div>

@@ -1,12 +1,17 @@
 import { ThemeProvider } from '@/providers/theme-provider'
-import { JsonLd, organization, webSite } from '@/components/seo/json-ld'
+import {
+   JsonLd,
+   organization,
+   SITE_URL,
+   webSite,
+} from '@/components/seo/json-ld'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import './globals.css'
 
 export const metadata = {
-   metadataBase: new URL('https://greendeskstudio.dev/'),
+   metadataBase: new URL(SITE_URL),
    ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION
       ? { verification: { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } }
       : {}),

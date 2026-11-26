@@ -39,6 +39,15 @@ export default function About() {
                and Core Web Vitals measurement. Questions about the project
                can be sent via the contact page.
             </p>
+            <p>
+               This project is Group SEO-61, Green Desk Studio / searchCraft.
+               The team members are:
+            </p>
+            <ul className="list-disc space-y-1 pl-6">
+               <li>Aditya Sirohi (E23CSEU1619) — Leader</li>
+               <li>Aryan Prajapati (E23CSEU1901)</li>
+               <li>Ayush Kumar (E23CSEU1599)</li>
+            </ul>
          </div>
       </>
    )

@@ -6,7 +6,13 @@ import useEmblaCarousel from 'embla-carousel-react'
 import Image from 'next/image'
 import { useEffect, useState } from 'react'
 
-export default function Carousel({ images }: { images: string[] }) {
+export default function Carousel({
+   images,
+   sizes,
+}: {
+   images: { src: string; alt: string }[]
+   sizes: string
+}) {
    const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [Autoplay()])
 
    const [selectedIndex, setSelectedIndex] = useState(0)
@@ -28,9 +34,20 @@ export default function Carousel({ images }: { images: string[] }) {
       <>
          <div className="overflow-hidden rounded-lg" ref={emblaRef}>
             <div className="flex">
-               {images.map((src, i) => (
-                  <div className="relative h-96 flex-[0_0_100%]" key={i}>
-                     <Image src={src} fill className="object-cover" alt="" />
+               {images.map(({ src, alt }, i) => (
+                  <div
+                     className="relative h-96 flex-[0_0_100%]"
+                     key={`${src}-${i}`}
+                  >
+                     <Image
+                        src={src}
+                        fill
+                        className="object-cover"
+                        alt={alt}
+                        sizes={sizes}
+                        priority={i === 0}
+                        loading={i === 0 ? 'eager' : 'lazy'}
+                     />
                   </div>
                ))}
             </div>

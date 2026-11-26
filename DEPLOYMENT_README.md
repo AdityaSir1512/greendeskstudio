@@ -321,8 +321,8 @@ The app also falls back to `http://localhost:7777` in
 `NEXT_PUBLIC_URL` is absent. This is suitable for local development but means
 the production environment variable must be set correctly.
 
-No old production domain was found in active app code. Generic social links
-and old upstream package metadata are not domain-routing configuration.
+No old production domain was found in active app code. Old upstream package
+metadata is not domain-routing configuration.
 
 ### What must be checked outside the repository
 
